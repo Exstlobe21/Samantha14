@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti 💌</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(135deg, #ce75ce, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+    .scene {
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    .tulip {
+        width: 280px;
+        animation: float 3s ease-in-out infinite;
+        filter: drop-shadow(0 5px 10px rgba(0,0,0,0.2));
+    }
+    .flower-left {
+        margin-right: 50px;
+    }
+    .flower-right {
+        margin-left: 50px;
+
+    }
+    .envelope {
+        width: 580px;
+        height: 360px;
+        background: #ff4d6d;
+        border-radius: 12px;
+        position: relative;
+        cursor: pointer;
+        animation: float 3s ease-in-out infinite;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+        z-index: 1;
+    }
+    .flap {
+        position: absolute;
+        inset: 0;
+        background: #ff6f91;
+        clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+        transform-origin: top;
+        transition: transform 0.8s ease;
+        z-index: 3;
+    }
+    .letter {
+        position:relative;
+        left: 20px;
+        width: 540px;
+        height: 760px;
+        background: white;
+        border-radius: 10px;
+        padding: 15px;
+        box-sizing: border-box;
+        text-align: center;
+        transform: translateY(-400px);
+        opacity: 0;
+        transition: all 0.8s ease;
+        z-index: 2;
+        overflow: hidden;
+    }
+    .letter img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+        margin-bottom: 10px;
+    }
+    .letter p {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        font-size: 30%;
+        color: #333;
+        margin: 8px 0;
+    }
+    .letter button {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        margin-top: 10px;
+        padding: 8px 20px;
+        border: none;
+        border-radius: 20px;
+        background: #ff4d6d;
+        color: white;
+        font-size: 20px;
+        cursor: pointer;
+    }
+    .question {
+        font-family: 'Playfair Display', serif;
+        font-style: italic;
+        display: none;
+        height: 100%;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .question h1 {
+        font-size: 20px;
+        color: #ff4d6d;
+        margin-bottom: 15px;
+    }
+    .open .flap {
+        transform: rotateX(180deg);
+    }
+    .open .letter {
+        transform: translateY(-150px);
+        opacity: 1;
+    }
+    .buttons {
+        position: relative;
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: 25px;
+        height: 80px;
+    }
+    button {
+        padding: 12px 25px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+    }
+    #yesBtn {
+        background: #e67397;
+        color: white;
+    }
+    #noBtn {
+        background: #999;
+        color: white;
+    }
+    .hidden {
+        display: none;
+    }
+    .yes-photo {
+        width: 80%;
+        max-width: 400px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+    }
+    @keyframes float {
+        0% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+        100% { transform: translateY(0); }
+    }
+</style>
+</head>
+<body>
+<div class="scene">
+    <img src="https://png.pngtree.com/png-clipart/20240814/original/pngtree-bouquet-of-purple-tulips-flower-png-image_15772004.png" class="tulip flower-left">
+<div class="envelope" id="envelope">
+    <div class="flap"></div>
+    <div class="letter">
+        <div class="content" id="content1">
+            <img src="https://scontent.fmec4-1.fna.fbcdn.net/v/t39.30808-6/456941260_8080447255376723_1909664221877262353_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHZTHVib6ouHOtYPhImTW5iPlLtF-qMA1U-Uu0X6owDVV5niQ1v9o4y79TNODXICZocnAnMme_nG_DoL6XbliWe&_nc_ohc=P41aVz8LPs0Q7kNvwGtezw3&_nc_oc=Admjf56B9QiQ2AAH7JfCb_PrTgcWYiqBLFrPIn2eqQoAdeOFvWMbGxCT9kzpPfayzB9LnfBfV08I67kgeu4FczyJ&_nc_zt=23&_nc_ht=scontent.fmec4-1.fna&_nc_gid=io7V8WwhcgEugYRp-We5CQ&oh=00_AfsH1DtvfiKlnuip2l-zXzmiZSQdSLO3C3PpI-bCHiCLhQ&oe=698857A3" alt="nosotros">
+            <p style="text-align: left; font-size: 16px; line-height: 1.5;">
+                <strong>Mi adorada Samantha, el tesoro de mi corazón:</strong><br><br>
+
+                Me encuentro hoy ante ti, no como el hombre perfecto que desearía ser,
+                sino como alguien que ha sido cautivado irremediablemente por tu luz.
+                Debo confesar, con el corazón en la mano, que mis acciones no siempre
+                han estado a la altura de la joya que eres tú; he fallado en ser el
+                caballero atento y devoto que tu gracia merece.<br><br>
+
+                Sin embargo, no confunda mi torpeza con falta de afecto. Mi amor por ti
+                es una llama que arde con una intensidad que las palabras apenas pueden
+                rozar, aunque mi orgullo o mi distracción a veces hayan ocultado su brillo.
+                No deseo otra cosa que dedicar mis días a convertirme en el hombre que sea
+                digno de caminar a tu lado, para que juntos seamos la envidia de la sociedad
+                y el refugio del otro.<br><br>
+
+                Permíteme contagiarme de esa magia inefable que solo tú posees y que me
+                hace anhelar ser especial ante tus ojos. Por ello, mi querida Samantha,
+                me veo obligado a no callar más y hacerte una pregunta de la cual depende
+                mi destino…
+        </p>
+            <button onclick="mostrarPregunta(event)">Continuar 💖</button>
+        </div>
+        <div class="question" id="content2">
+            <h1>¿Quieres ser mi San Valentín? 💕</h1>
+            <div class="buttons">
+                <button id="yesBtn" onclick="aceptar()">Sí 💕</button>
+                <button id="noBtn">No 🥺</button>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    const envelope = document.getElementById("envelope");
+    const content1 = document.getElementById("content1");
+    const content2 = document.getElementById("content2");
+    const noBtn = document.getElementById("noBtn");
+    const yesBtn = document.getElementById("yesBtn");
+    const frases = ["¿Estás segurísima? 🤨",
+    "¿Pero segurísima-segurísima? 😅",
+    "Piénsalo otra vez… 💭",
+    "¿Y si lo reconsideras? 🥺",
+    "Última oportunidad… 👀",
+    "¿De verdad vas a decir que no? 😮",
+    "Tal vez fue un clic accidental 😏",
+    "Respira… ahora vuelve a intentarlo 😌",
+    "¿Segura que quieres romperme el corazón? 💔",
+    "Oye… yo creo que sí quieres 💖",
+    "Mira bien el botón de “Sí” 👈😌",
+    "Esto se está poniendo incómodo 😬",
+    "¿Y si mejor decimos que sí? 😍",
+    "No te preocupes, nadie está mirando 👀",
+    "Está bien… pero piénsalo una vez más 💌",
+    "Último intento, lo juro 🙏",
+    "Ya no tienes oportunidades… 😶",
+    "Si sigues así, tendré que asumir que sí quieres 😏",
+    "Entonces… ¿serás mi San Valentín? 💘",
+    "Siiiiiii  💖"];
+      let index = 0;
+
+    envelope.addEventListener("click", () => {
+        envelope.classList.add("open");
+    });
+    function mostrarPregunta(e) {
+        e.stopPropagation();
+        content1.style.display = "none";
+        content2.style.display = "flex";
+    }
+    function aceptar() {
+      document.body.innerHTML = ` <div style=" font-family: 'Playfair Display', serif; font-style: italic; height:100vh; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;"> <img src="https://i.pinimg.com/736x/fd/b4/1b/fdb41b9985defa09ae2159ade38f0dc8.jpg" class="yes-photo" style="max-width:300px; border-radius:10px; margin-bottom:20px;"> <h2>💖¡¡SIIIIII!!💖</h2> <h3>Si quieres ser mi San Valentín 💘</h3> <h3>Te amo mucho mi amorichito</h3> </div> `;
+    }
+
+    // Botón Sí → acepta directamente
+    yesBtn.addEventListener("click", aceptar);
+
+    // Botón No → cambia frases en bucle
+    noBtn.addEventListener("click", () => {
+      noBtn.innerText = frases[index];
+      index++;
+      if (index >= frases.length) {
+        aceptar(); // cuando llega al final, acepta automáticamente
+      }
+    });
+      
+</script>
+    <img src="https://png.pngtree.com/png-clipart/20240814/original/pngtree-bouquet-of-purple-tulips-flower-png-image_15772004.png" class="tulip flower-right">
+</div>
+</body>
+</html>
